@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased (next)
+
+Prepared, not merged: drupal 12 is supported here once the owner widens decision 11. Until then
+`1.x` is the branch the bridges require.
+
+- Added: drupal 12 in the version matrix.
+
 ## Unreleased (1.x)
 
 Nothing is released yet. Profile schema 1.

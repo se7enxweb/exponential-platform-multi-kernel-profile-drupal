@@ -1,12 +1,13 @@
-# Exponential Platform Multi-Kernel Bridge profile: Drupal 10 and 11. Schema: profile.schema.json (schema 1).
+# Exponential Platform Multi-Kernel Bridge profile: Drupal 10, 11 and 12. Schema: profile.schema.json (schema 1).
 schema: 1
 name: drupal
 kernel: drupal
-description: Drupal 10 and 11
+description: Drupal 10, 11 and 12
 upstream:
   package: drupal/core
   releases: https://repo.packagist.org/p2/drupal/core.json
 versions:
+  '12': supported
   '11': supported
   '10': supported
   '9': removed
