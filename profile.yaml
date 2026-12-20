@@ -35,5 +35,5 @@ conformance:
   p95_ms: 800
 last_conformance:
   date: '2026-12-20'
-  upstream_version: '11.5.1'
+  upstream_version: '12.0.1'
   result: pass
