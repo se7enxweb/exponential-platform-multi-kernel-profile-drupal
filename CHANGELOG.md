@@ -2,7 +2,7 @@
 
 ## Unreleased (1.x)
 
-Nothing is released yet. Profile schema 1.
+Profile schema 1.
 
 - Added: drupal 12 supported (decision 11 widened on 2026-12-21; branch `next` merged).
 - Added: Profile for Drupal 10 and 11: version matrix, transport, conformance probes.
